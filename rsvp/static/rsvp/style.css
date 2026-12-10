@@ -117,6 +117,12 @@ a {
 
 .card h2 { margin-top: 0; }
 
+.card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    margin-bottom: 4px;
+}
+
 .centred {
     text-align: center;
 }
