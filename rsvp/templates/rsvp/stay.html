@@ -1,19 +1,90 @@
 {% extends "rsvp/base.html" %}
 {% block content %}
-<h1>Places to stay</h1>
-<p>Here are a few places near the venue. Please book directly with them.</p>
+<div class="card">
+    <h1>Places to stay</h1>
+    <p>Here are some places near the venue. Please book directly with them.</p>
+</div>
 
-<h2>[Hotel name]</h2>
-<p>[Distance] from the venue · [Price guide]</p>
-<p><a href="#">Visit website</a></p>
+<div class="card">
+    <h2>Lochgreen House Hotel</h2>
+    <p>A limited number of rooms are being held at the venue for the wedding. Get in touch with us to check what's available.</p>
+</div>
 
-<h2>[Guest house name]</h2>
-<p>[Distance] from the venue · [Price guide]</p>
-<p><a href="#">Visit website</a></p>
+<div class="card">
+    <h2>Troon</h2>
 
-<h2>[Guest house name]</h2>
-<p>[Distance] from the venue · [Price guide]</p>
-<p><a href="#">Visit website</a></p>
+    <h3>Sandhill House B&amp;B</h3>
+    <p>About 0.5 miles from Lochgreen</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Sandhill+House+Troon">See on map</a></p>
 
-<p><a class=button href="{% url 'coach' %}">Continue</a></p>
+    <h3>Piersland House</h3>
+    <p>About 0.7 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Piersland+House+Troon">See on map</a></p>
+
+    <h3>Tigh Dearg B&amp;B</h3>
+    <p>About 1 mile</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Tigh+Dearg+Troon">See on map</a></p>
+
+    <h3>The Loans Inn</h3>
+    <p>About 1.5 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Loans+Inn+Troon">See on map</a></p>
+
+    <h3>Anchorage Hotel</h3>
+    <p>About 2 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Anchorage+Hotel+Troon">See on map</a></p>
+
+    <h3>The Salt Lodge</h3>
+    <p>About 2 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Salt+Lodge+Troon">See on map</a></p>
+
+    <h3>Highgrove House</h3>
+    <p>About 3.5 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Highgrove+House+Troon">See on map</a></p>
+</div>
+
+<div class="card">
+    <h2>Prestwick &amp; Monkton</h2>
+
+    <h3>Premier Inn Ayr/Prestwick Airport</h3>
+    <p>About 2 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Premier+Inn+Prestwick+Airport">See on map</a></p>
+
+    <h3>Deira Hotel</h3>
+    <p>About 2.5 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Deira+Hotel+Prestwick">See on map</a></p>
+
+    <h3>Carlton Hotel</h3>
+    <p>About 3 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Carlton+Hotel+Prestwick">See on map</a></p>
+</div>
+
+<div class="card">
+    <h2>Ayr</h2>
+
+    <h3>The Beechwood Guest House</h3>
+    <p>About 4 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Beechwood+Guest+House+Ayr">See on map</a></p>
+
+    <h3>Premier Inn Ayr A77/Racecourse</h3>
+    <p>About 4 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Premier+Inn+Ayr+Racecourse">See on map</a></p>
+
+    <h3>Travelodge Ayr</h3>
+    <p>About 4 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Travelodge+Ayr">See on map</a></p>
+
+    <h3>Fairfield House</h3>
+    <p>About 5 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Fairfield+House+Ayr">See on map</a></p>
+
+    <h3>Lochinver Guest House</h3>
+    <p>About 5 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Lochinver+Guest+House+Ayr">See on map</a></p>
+
+    <h3>The Burnside Guest House</h3>
+    <p>About 5 miles</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Burnside+Guest+House+Ayr">See on map</a></p>
+</div>
+
+<p><a class="button" href="{% url 'coach' %}">Continue</a></p>
 {% endblock %}
