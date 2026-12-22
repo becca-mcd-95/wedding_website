@@ -27,7 +27,13 @@ SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "...your existing django-insecu
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.environ.get("DJANGO_DEBUG", "True") == "True"
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "kindlyreply.uk",
+    "www.kindlyreply.uk",
+    "kindlyreply.eu.pythonanywhere.com",
+]
 
 
 # Application definition
